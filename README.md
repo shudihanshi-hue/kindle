@@ -13,6 +13,8 @@
 | 子文件夹 | 书名 | 作者 | 格式 |
 |---|---|---|---|
 | `Rhythms_of_the_Brain/` | 大脑节律 | György Buzsáki | azw3 / mobi / epub / pdf(A4) |
+| `Biophysics_of_Computation_Koch/` | 生物计算学 | Christof Koch | azw3 / mobi / epub / pdf(A4) |
+| `Ion_Channels_of_Excitable_Membranes_Hille/` | 离子通道 | Bertil Hille | azw3 / mobi / epub / pdf(A4) |
 
 ## 格式说明
 
